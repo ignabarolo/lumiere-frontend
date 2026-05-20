@@ -1,0 +1,39 @@
+@if (isLoading()) {
+  <div class="loading">Loading user...</div>
+}
+
+@if (error()) {
+  <div class="error">{{ error() }}</div>
+}
+
+@if (user()) {
+  <div class="user-detail">
+    <h2>User Details</h2>
+    <dl>
+      <dt>ID</dt>
+      <dd>{{ user()!.id }}</dd>
+
+      <dt>Email</dt>
+      <dd>{{ user()!.email }}</dd>
+
+      <dt>First Name</dt>
+      <dd>{{ user()!.firstName }}</dd>
+
+      <dt>Last Name</dt>
+      <dd>{{ user()!.lastName }}</dd>
+
+      <dt>State</dt>
+      <dd>{{ user()!.state }}</dd>
+
+      <dt>Created</dt>
+      <dd>{{ user()!.created | dateFormat }}</dd>
+
+      <dt>Modified</dt>
+      <dd>{{ user()!.modified | dateFormat }}</dd>
+    </dl>
+
+    <div class="actions">
+      <button type="button" (click)="goBack()" class="btn btn-back">Back to List</button>
+    </div>
+  </div>
+}
