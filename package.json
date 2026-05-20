@@ -10,7 +10,7 @@
     "serve:ssr:lumiere-frontend": "node dist/lumiere-frontend/server/server.mjs"
   },
   "private": true,
-  "packageManager": "npm@11.12.1",
+  "packageManager": "pnpm@11.1.3",
   "dependencies": {
     "@angular/common": "^21.2.0",
     "@angular/compiler": "^21.2.0",
